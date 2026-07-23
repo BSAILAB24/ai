@@ -1,0 +1,6 @@
+{
+  "name": "인공지능 퍼셉트론 시뮬레이터",
+  "description": "고등학교 정보(인공지능) 교육용 퍼셉트론 가중치 수정 시각화 및 경계선 학습 시뮬레이터",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
